@@ -1,0 +1,10 @@
+{
+  "terminal.external.windowsExec": "cmd.exe",
+  "terminal.explorerKind": "external",
+  "cmake.generator": "Ninja",
+  "cmake.configureSettings": {
+    "CMAKE_EXPORT_COMPILE_COMMANDS": "ON"
+  },
+  "cmake.buildDirectory": "${workspaceFolder}/build",
+  "clangd.arguments": ["--compile-commands-dir=build"]
+}
